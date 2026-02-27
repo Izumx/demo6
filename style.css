@@ -1,0 +1,45 @@
+body {
+  min-height: 100vh;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 5fr;
+  gap: 10px ;
+  height: 300px;
+  flex-direction: column;
+}
+.scoreboard-letter {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #ccc;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 3px;
+  text-transform: uppercase;
+}
+
+.correct {
+  background-color: #6aaa64;
+  color: white;
+  border-color: #6aaa64;
+}
+
+.close {
+  background-color: #c9b458;
+  color: white;
+  border-color: #c9b458;
+}
+
+.wrong {
+  background-color: #787c7e;
+  color: white;
+  border-color: #787c7e;
+}
